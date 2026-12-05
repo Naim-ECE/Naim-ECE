@@ -16,6 +16,7 @@
 - 📄 Know about my experiences [Resume](https://drive.google.com/file/d/1YTmfDt-3dcsCBgEwXv504FvHiWTMXvcD/view?usp=drive_link)
 - ⚙ Current Occupation **Home Tutor**
 - ⚡ Fun fact **I think I am a funny person**
+- 🎮 Play games [here!](https://solosquad-phi.vercel.app/)
 
 <h3 align="left">Connect with me:</h3>
 
