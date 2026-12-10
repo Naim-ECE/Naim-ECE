@@ -17,6 +17,7 @@
 - ⚙ Current Occupation **Home Tutor**
 - ⚡ Fun fact **I think I am a funny person**
 - 🎮 Play games [here!](https://solosquad-phi.vercel.app/)
+- 📖 Portfolio [Link](https://mdnaimur-rahman-naim.vercel.app/)
 
 <h3 align="left">Connect with me:</h3>
 
